@@ -1,5 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
-import { UserService, CreateUserData, UpdateUserData, GetUsersParams, UserCounts } from '../services/userService'
+import { UserService, CreateUserData, UpdateUserData, GetUsersParams } from '../services/userService'
 
 export function useUserById(id: string | number | null | undefined) {
   const { data, isLoading, error } = useQuery({

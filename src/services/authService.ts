@@ -28,7 +28,7 @@ export class AuthService {
     return result
   }
 
-  static async validateToken(token: string) {
+  static async validateToken(_token: string) {
     return apiRequest<User>('get', '/auth/validate')
   }
 } 
